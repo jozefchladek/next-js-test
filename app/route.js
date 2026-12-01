@@ -26,7 +26,7 @@ export async function GET() {
   const envFile = fs.existsSync(envPath) ? fs.readFileSync(envPath, 'utf8') : '(.env neexistuje)';
 
   const body = [
-    `V2`,
+    `V3`,
     `Im running on node version: ${process.version}`,
     `cwd: ${process.cwd()}`,
     `uid: ${process.getuid?.()}`,
